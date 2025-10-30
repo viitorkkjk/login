@@ -1,0 +1,72 @@
+body{
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+}
+  .boxlogin{
+  background-color: #82828271;
+  width: 40vh;
+  height: 50%;
+  text-align: center;
+  border-radius: 30px;  
+}  
+.loc{
+  text-align: justify;
+  margin-left: 20px;
+  margin-bottom: 2px;
+}
+.checkbox{
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.6em;
+}
+.check{
+  margin-right: -7%;
+  margin-left: 41px;
+}
+.forgot{
+  margin-top: 9px;
+  margin-right: 10%;
+}
+button{
+  width: 50%;
+  font-size: 1.2em;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.usu{
+    text-align: justify;
+    margin-left: 20px;
+    margin-bottom: 1px;
+    margin-left: 1px;
+}
+input{
+    margin-left: 20px;
+    margin-right: 43px;
+    width: 80%;
+}
+.infos{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.campo{
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    margin-left: 12px;
+}
+.input1{
+    margin-left: 0px;
+    width: 100px;
+}
+.input2{
+    margin-left: 0px;
+}
+.log{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
